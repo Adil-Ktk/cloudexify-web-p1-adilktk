@@ -3,7 +3,7 @@
 ## CloudExify Web Development Internship — Month 1, Project 1
 
 - **Name:** Muhammad Ilyas Adil
-- **Registration Number:** _[SP24-BSE-002]_
+- **Registration Number:** _[CX-INT-2026-GEN-0211]_
 - **Build Track chosen:** Terminal Coder
 - **Live Vercel link:** [https://cloudexify-web-p1-adilktk.vercel.app](https://cloudexify-web-p1-adilktk.vercel.app)
 
