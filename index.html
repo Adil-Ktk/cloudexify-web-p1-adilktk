@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Muhammad Ilyas Adil — Software Engineer & Full-Stack Developer</title>
+<meta name="description" content="Portfolio of Muhammad Ilyas Adil — Software Engineering student, Full-Stack & AI developer.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-theme="dark">
+
+<div id="progress"></div>
+
+<!-- ============ EASTER EGG BADGE (hidden, Konami code) ============ -->
+<div id="easterEgg" class="easter-egg">
+  <div class="ee-card">
+    <div class="ee-line">$ sudo unlock --achievement</div>
+    <div class="ee-title">🏆 Achievement Unlocked</div>
+    <div class="ee-sub">konami_sequence_detected.exe</div>
+    <button id="eeClose">close</button>
+  </div>
+</div>
+
+<!-- ============ NAV ============ -->
+<header>
+  <nav class="wrap">
+    <a href="#hero" class="logo">~/ilyas-adil</a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about">about</a></li>
+      <li><a href="#skills">skills</a></li>
+      <li><a href="#projects">projects</a></li>
+      <li><a href="#internship">internship</a></li>
+      <li><a href="#education">education</a></li>
+      <li><a href="#activities">activities</a></li>
+      <li><a href="#contact">contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button id="themeToggle" class="icon-btn" aria-label="Toggle theme" title="Toggle light/dark theme">◐</button>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">☰</button>
+    </div>
+  </nav>
+</header>
+
+<main>
+
+  <!-- ============ HERO — terminal window boot sequence ============ -->
+  <section class="hero wrap" id="hero">
+    <div class="terminal-window" id="bootTerminal">
+      <div class="term-titlebar">
+        <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+        <span class="term-title">guest@ilyas-adil: ~</span>
+      </div>
+      <div class="term-body" id="termBody">
+        <div class="term-line"><span class="prompt">guest@ilyas-adil:~$</span> <span id="bootLine1"></span></div>
+        <div class="term-line" id="bootLine2Wrap" hidden><span class="prompt">guest@ilyas-adil:~$</span> <span id="bootLine2"></span></div>
+        <div class="term-line" id="bootLine3Wrap" hidden><span class="output" id="bootLine3"></span></div>
+        <div class="term-line" id="bootLine4Wrap" hidden><span class="prompt">guest@ilyas-adil:~$</span> <span id="bootLine4"></span></div>
+        <div class="term-line" id="bootLine5Wrap" hidden><span class="output" id="bootLine5"></span></div>
+        <div class="term-line" id="bootLine6Wrap" hidden><span class="prompt">guest@ilyas-adil:~$</span> <span id="typedRole"></span><span class="cursor"></span></div>
+      </div>
+    </div>
+
+    <div class="avatar-mono" aria-hidden="true">
+      <span>MIA</span>
+    </div>
+
+    <h1>Muhammad Ilyas Adil</h1>
+    <p class="hero-desc">Software Engineering student at COMSATS University Islamabad, building full-stack web platforms and AI-powered automation. I care about clean architecture, real user problems, and shipping things that actually work in production.</p>
+
+    <div class="hero-meta">
+      <span>📍 Islamabad, Pakistan</span>
+      <a href="mailto:muhammadilyasadil15@gmail.com">muhammadilyasadil15@gmail.com</a>
+      <a href="https://github.com/Adil-Ktk" target="_blank" rel="noopener">GitHub ↗</a>
+      <a href="https://www.linkedin.com/in/adilktk/" target="_blank" rel="noopener">LinkedIn ↗</a>
+    </div>
+
+    <div class="hero-cta">
+      <a href="#projects" class="btn primary">./view-projects.sh</a>
+      <a href="assets/resume.pdf" class="btn" download>./download-resume.pdf</a>
+    </div>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section class="block wrap" id="about">
+    <div class="section-head reveal">
+      <div class="section-tag">$ cat about.txt</div>
+      <h2>Academic objective</h2>
+    </div>
+    <div class="about-grid">
+      <div class="reveal">
+        <p>Software Engineering student at COMSATS University Islamabad, Wah Campus, currently in the 5th semester with a CGPA of 3.13/4.00. I have a solid foundation in software engineering principles, web technologies, database systems, and development practices.</p>
+        <p>I'm most engaged by full-stack web development, modern web applications, and AI-powered automation — building scalable platforms, intelligent systems, and API integrations that genuinely improve productivity and user experience. I keep expanding my technical range through academic projects, self-learning, and hands-on building.</p>
+      </div>
+      <div class="reveal stats">
+        <div class="stat"><div class="num">3.13</div><div class="label">CGPA / 4.00</div></div>
+        <div class="stat"><div class="num">5th</div><div class="label">Semester</div></div>
+        <div class="stat"><div class="num">6</div><div class="label">Projects Shipped</div></div>
+        <div class="stat"><div class="num">2024</div><div class="label">Started B.S. SE</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SKILLS — scroll-triggered install bars ============ -->
+  <section class="block wrap" id="skills">
+    <div class="section-head reveal">
+      <div class="section-tag">$ npm run skills --list</div>
+      <h2>Technical toolkit</h2>
+    </div>
+    <div class="skills-terminal reveal">
+      <div class="skill" data-percent="80">
+        <div class="skill-top"><span>languages</span><span class="skill-pct">0%</span></div>
+        <div class="bar"><div class="fill"></div></div>
+        <div class="skill-tags">Python · Java · C++ · SQL · JavaScript · HTML/CSS</div>
+      </div>
+      <div class="skill" data-percent="70">
+        <div class="skill-top"><span>backend</span><span class="skill-pct">0%</span></div>
+        <div class="bar"><div class="fill"></div></div>
+        <div class="skill-tags">Laravel · PHP</div>
+      </div>
+      <div class="skill" data-percent="65">
+        <div class="skill-top"><span>frontend</span><span class="skill-pct">0%</span></div>
+        <div class="bar"><div class="fill"></div></div>
+        <div class="skill-tags">React · HTML/CSS · Django · jQuery</div>
+      </div>
+      <div class="skill" data-percent="72">
+        <div class="skill-top"><span>databases</span><span class="skill-pct">0%</span></div>
+        <div class="bar"><div class="fill"></div></div>
+        <div class="skill-tags">MySQL · Supabase · PostgreSQL</div>
+      </div>
+      <div class="skill" data-percent="85">
+        <div class="skill-top"><span>tools</span><span class="skill-pct">0%</span></div>
+        <div class="bar"><div class="fill"></div></div>
+        <div class="skill-tags">Git/GitHub · VS Code · Cisco Packet Tracer · Google Colab</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PROJECTS — live filter ============ -->
+  <section class="block wrap" id="projects">
+    <div class="section-head reveal">
+      <div class="section-tag">$ ls projects/ --filter</div>
+      <h2>Academic & technical projects</h2>
+    </div>
+
+    <div class="filter-bar reveal">
+      <button class="filter-btn active" data-filter="all">grep --all</button>
+      <button class="filter-btn" data-filter="php">grep --tag=php</button>
+      <button class="filter-btn" data-filter="flutter">grep --tag=flutter</button>
+      <button class="filter-btn" data-filter="java">grep --tag=java</button>
+      <button class="filter-btn" data-filter="cpp">grep --tag=cpp</button>
+      <button class="filter-btn" data-filter="html-css">grep --tag=html-css</button>
+    </div>
+
+    <div class="projects-grid" id="projectGrid">
+
+      <div class="project-card reveal" data-card data-tags="php,mysql">
+        <div class="p-top"><span class="p-tag">$ ./run</span><span class="p-year">2026</span></div>
+        <h3>GymPass Portal</h3>
+        <div class="p-sub">Multi-Gym Membership System · Full-Stack Web App</div>
+        <ul>
+          <li>Multi-role portal for admin, gym owner, and member with role-based access via custom middleware</li>
+          <li>Area-based membership validation — one membership grants access only within its registered area</li>
+          <li>Digital membership cards with auto-generated verification codes and real-time visit logging</li>
+          <li>Deployed to production on Railway with GitHub-integrated CI and MySQL provisioning</li>
+        </ul>
+        <div class="p-stack"><span>PHP</span><span>MySQL</span><span>Railway</span><span>CI/CD</span></div>
+      </div>
+
+      <div class="project-card reveal" data-card data-tags="flutter">
+        <div class="p-top"><span class="p-tag">$ ./run</span><span class="p-year">2026</span></div>
+        <h3>Smart Expense Tracker</h3>
+        <div class="p-sub">Personal Finance Management · Mobile App</div>
+        <ul>
+          <li>Cross-platform app for tracking income/expenses with secure Supabase Auth</li>
+          <li>Full CRUD transaction management synced live with a PostgreSQL database</li>
+          <li>Automatic, dynamically-updating income, expense, and balance calculations</li>
+          <li>Dark-themed UI built on Material 3 design principles with categorized transactions</li>
+        </ul>
+        <div class="p-stack"><span>Flutter</span><span>Dart</span><span>Supabase</span><span>PostgreSQL</span></div>
+      </div>
+
+      <div class="project-card compact reveal" data-card data-tags="cpp">
+        <div class="p-top"><span class="p-tag">$ ./run</span><span class="p-year">2025</span></div>
+        <h3>Snake & Ladder Game</h3>
+        <div class="p-sub">DSA Console Game · C++</div>
+        <ul>
+          <li>Two-player game using a linked-list board with 100 interconnected nodes</li>
+          <li>Color-formatted console board with animated dice rolls and victory ASCII art</li>
+        </ul>
+        <div class="p-stack"><span>C++</span><span>OOP</span><span>DSA</span></div>
+      </div>
+
+      <div class="project-card compact reveal" data-card data-tags="java,mysql">
+        <div class="p-top"><span class="p-tag">$ ./run</span><span class="p-year">2025</span></div>
+        <h3>Airline Management System</h3>
+        <div class="p-sub">OOP & Database Systems · Java, MySQL</div>
+        <ul>
+          <li>Desktop app covering booking, cancellation, rescheduling, and boarding</li>
+          <li>Relational MySQL integration with a Java GUI built on OOP design patterns</li>
+        </ul>
+        <div class="p-stack"><span>Java</span><span>MySQL</span><span>GUI</span></div>
+      </div>
+
+      <div class="project-card compact reveal" data-card data-tags="cpp">
+        <div class="p-top"><span class="p-tag">$ ./run</span><span class="p-year">2024</span></div>
+        <h3>Student Record Management</h3>
+        <div class="p-sub">Semester Project · C++</div>
+        <ul>
+          <li>Admin and user interfaces for add, search, update, delete, and authentication</li>
+        </ul>
+        <div class="p-stack"><span>C++</span></div>
+      </div>
+
+      <div class="project-card compact reveal" data-card data-tags="html-css">
+        <div class="p-top"><span class="p-tag">$ ./run</span><span class="p-year">2024</span></div>
+        <h3>Netflix & Amazon Clone</h3>
+        <div class="p-sub">Frontend Project · HTML, CSS</div>
+        <ul>
+          <li>Responsive frontend clones focused on layout structuring and UI styling</li>
+        </ul>
+        <div class="p-stack"><span>HTML</span><span>CSS</span></div>
+      </div>
+    </div>
+    <p class="no-results" id="noResults" hidden>$ grep: no projects matched this tag</p>
+  </section>
+
+  <!-- ============ INTERNSHIP ============ -->
+  <section class="block wrap" id="internship">
+    <div class="section-head reveal">
+      <div class="section-tag">$ tail -f internship.log</div>
+      <h2>CloudExify Internship — Live Progress</h2>
+    </div>
+
+    <div class="internship-intro reveal">
+      <p>Currently interning at <strong>CloudExify</strong> (Web Development track, Month 1), building frontend projects with HTML5, CSS3, JavaScript, and Bootstrap — starting with this portfolio itself as Project 1.</p>
+    </div>
+
+    <div class="internship-grid">
+      <div class="project-card compact reveal" data-card>
+        <div class="p-top"><span class="p-tag">program</span></div>
+        <h3>CloudExify Internship</h3>
+        <div class="p-sub">Full Stack Web Development · Month 1</div>
+        <ul><li>Frontend & Responsive Design track</li></ul>
+      </div>
+
+      <div class="project-card compact reveal" data-card>
+        <div class="p-top"><span class="p-tag">status</span></div>
+        <h3>In Progress</h3>
+        <div class="p-sub">Month 1 of 2</div>
+        <ul><li>Project 1: Portfolio · Project 2: E-Commerce Product Page</li></ul>
+      </div>
+
+      <div class="project-card compact reveal" data-card>
+        <div class="p-top"><span class="p-tag">focus</span></div>
+        <h3>Full-Stack Dev</h3>
+        <div class="p-sub">Portfolio & Drop Store</div>
+        <ul><li>HTML5, CSS3, JavaScript, Bootstrap</li></ul>
+      </div>
+    </div>
+
+    <div class="week-log reveal" id="weekLog">
+      <div class="week-item">
+        <div class="week-badge">Week 01 <span class="dot-live"></span></div>
+        <div class="week-body">
+          <h4>Portfolio — Project 1</h4>
+          <p>Built and deployed this Terminal Coder–themed portfolio for CloudExify's Month 1 Project 1 submission.</p>
+        </div>
+      </div>
+      <!-- Add future weeks here, same structure:
+      <div class="week-item">
+        <div class="week-badge">Week 02</div>
+        <div class="week-body">
+          <h4>Task title</h4>
+          <p>Description.</p>
+        </div>
+      </div>
+      -->
+    </div>
+  </section>
+
+  <!-- ============ EDUCATION ============ -->
+  <section class="block wrap" id="education">
+    <div class="section-head reveal">
+      <div class="section-tag">$ cat education.json</div>
+      <h2>Academic background</h2>
+    </div>
+    <div class="timeline reveal">
+      <div class="tl-item">
+        <div class="tl-date">2024 — 2028</div>
+        <h3>COMSATS University Islamabad, Wah Campus</h3>
+        <div class="tl-sub">Bachelor of Science in Software Engineering · CGPA 3.13/4.00 · 5th Semester</div>
+        <p>Building a strong foundation across programming, systems, and software design — coursework spans the full stack from low-level data structures to applied web and mobile development.</p>
+        <div class="coursework">
+          <span>Programming Fundamentals</span><span>OOP</span><span>Database Systems</span>
+          <span>Artificial Intelligence</span><span>Data Structures & Algorithms</span>
+          <span>Computer Networks</span><span>Information Security</span>
+          <span>Software Engineering</span><span>Digital Logic Design</span>
+          <span>Web Development</span><span>Mobile App Development</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ACTIVITIES ============ -->
+  <section class="block wrap" id="activities">
+    <div class="section-head reveal">
+      <div class="section-tag">$ history | grep achievements</div>
+      <h2>Beyond coursework</h2>
+    </div>
+    <div class="activity-list reveal">
+      <div class="activity-item">
+        <div class="a-org">GDGoC<br>Air University</div>
+        <div>
+          <h4>AI Workshop — Beyond Prompting: Building Real AI Systems</h4>
+          <p>Two-day workshop on AI systems, prompt engineering, and Google technologies. Awarded a Certificate of Participation.</p>
+        </div>
+      </div>
+      <div class="activity-item">
+        <div class="a-org">Google &<br>Coursera</div>
+        <div>
+          <h4>AI Fundamentals Course</h4>
+          <p>Completed an online course covering fundamental AI concepts, machine learning basics, and practical applications. Earned a verified Certificate of Completion.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT — real form with validation ============ -->
+  <section class="block wrap contact-block" id="contact">
+    <div class="section-head reveal">
+      <div class="section-tag">$ ./send-message.sh</div>
+      <h2>Let's build something worth shipping.</h2>
+    </div>
+    <p class="lead reveal">Open to internships, collaborations, and interesting full-stack or AI projects.</p>
+
+    <div class="contact-layout reveal">
+      <form id="contactForm" class="contact-form" novalidate>
+        <div class="form-row">
+          <label for="cf-name">name</label>
+          <input type="text" id="cf-name" name="name" placeholder="Your name" required>
+          <span class="error-msg" id="err-name"></span>
+        </div>
+        <div class="form-row">
+          <label for="cf-email">email</label>
+          <input type="email" id="cf-email" name="email" placeholder="you@example.com" required>
+          <span class="error-msg" id="err-email"></span>
+        </div>
+        <div class="form-row">
+          <label for="cf-message">message</label>
+          <textarea id="cf-message" name="message" rows="5" placeholder="Say hello..." required></textarea>
+          <span class="error-msg" id="err-message"></span>
+        </div>
+        <button type="submit" class="btn primary">./submit.sh</button>
+        <p class="form-success" id="formSuccess" hidden>$ 200 OK — message noted. I'll get back to you soon.</p>
+      </form>
+
+      <div class="contact-links">
+        <a class="contact-card" href="mailto:muhammadilyasadil15@gmail.com">
+          <span class="c-label">email</span>
+          <span class="c-value">muhammadilyasadil15@gmail.com</span>
+        </a>
+        <a class="contact-card" href="https://wa.me/923700916567" target="_blank" rel="noopener">
+          <span class="c-label">whatsapp</span>
+          <span class="c-value">+92 370-0916567</span>
+        </a>
+        <a class="contact-card" href="https://github.com/Adil-Ktk" target="_blank" rel="noopener">
+          <span class="c-label">github</span>
+          <span class="c-value">@Adil-Ktk</span>
+        </a>
+        <a class="contact-card" href="https://www.linkedin.com/in/adilktk/" target="_blank" rel="noopener">
+          <span class="c-label">linkedin</span>
+          <span class="c-value">/in/adilktk</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="wrap">
+  <span>© 2026 Muhammad Ilyas Adil</span>
+  <div class="footer-social">
+    <a href="https://github.com/Adil-Ktk" target="_blank" rel="noopener">GitHub</a>
+    <a href="https://www.linkedin.com/in/adilktk/" target="_blank" rel="noopener">LinkedIn</a>
+    <a href="https://wa.me/923700916567" target="_blank" rel="noopener">WhatsApp</a>
+    <a href="mailto:muhammadilyasadil15@gmail.com">Email</a>
+  </div>
+  <span>Islamabad, Pakistan</span>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
